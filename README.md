@@ -14,12 +14,12 @@ x install nanobrew
 
 ## Code insight
 
-Total: **87,426** lines of code across **153** files in the top 5 languages.
+Total: **87,952** lines of code across **154** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
 | Json | 42,186 | 0 | 0 | 30 |
-| Zig | 31,903 | 3,517 | 3,584 | 67 |
+| Zig | 32,429 | 3,525 | 3,617 | 68 |
 | JavaScript | 8,303 | 26 | 594 | 15 |
 | Python | 3,931 | 132 | 421 | 31 |
 | Sh | 1,036 | 142 | 149 | 10 |
@@ -33,27 +33,27 @@ Total: **87,426** lines of code across **153** files in the top 5 languages.
 ## Release
 
 - **Latest**: `intel-libraries-45799733378-1` (2026-11-07)
-- **Last commit**: 2026-11-26
+- **Last commit**: 2026-12-03
 - **Assets in release**: 10
 
 ## Popularity
 
-- **Stars**: 1,167 · **Forks**: 23 · **Open issues**: 267 · **Contributors**: 8
+- **Stars**: 1,169 · **Forks**: 23 · **Open issues**: 268 · **Contributors**: 9
 
 ## Totals (cumulative)
 
-- **Releases**: 60 · **Merged PRs**: 194 · **Open PRs**: 9 · **Closed issues**: 258 · **Open issues**: 9 · **Commits**: 840
+- **Releases**: 60 · **Merged PRs**: 195 · **Open PRs**: 9 · **Closed issues**: 259 · **Open issues**: 9 · **Commits**: 841
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-02 | 4 | 39 | 6 | 1 | 3 | 52 |
-| last60d | 2026-10-03 | 4 | 59 | 8 | 37 | 8 | 81 |
-| 90d | 2026-09-03 | 16 | 81 | 9 | 42 | 9 | 126 |
-| last180d | 2026-06-05 | 27 | 100 | 9 | 81 | 9 | 209 |
-| 360d | 2025-12-07 | 60 | 194 | 9 | 258 | 9 | 616 |
-| last720d | 2024-12-12 | 60 | 194 | 9 | 258 | 9 | 840 |
+| 30d | 2026-11-04 | 3 | 40 | 6 | 2 | 3 | 53 |
+| last60d | 2026-10-05 | 4 | 58 | 8 | 38 | 8 | 82 |
+| 90d | 2026-09-05 | 16 | 82 | 9 | 43 | 9 | 127 |
+| last180d | 2026-06-07 | 27 | 101 | 9 | 82 | 9 | 210 |
+| 360d | 2025-12-09 | 60 | 195 | 9 | 259 | 9 | 617 |
+| last720d | 2024-12-14 | 60 | 195 | 9 | 259 | 9 | 841 |
 
 ## Release assets
 
@@ -79,4 +79,4 @@ Install metadata for nanobrew lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261202.yml` · 2026-12-02T22:26:30Z._
+_Snapshot: `data/card/261204.yml` · 2026-12-04T02:32:02Z._
