@@ -38,22 +38,22 @@ Total: **88,071** lines of code across **154** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 1,170 · **Forks**: 24 · **Open issues**: 268 · **Contributors**: 9
+- **Stars**: 1,170 · **Forks**: 24 · **Open issues**: 269 · **Contributors**: 9
 
 ## Totals (cumulative)
 
-- **Releases**: 60 · **Merged PRs**: 196 · **Open PRs**: 8 · **Closed issues**: 261 · **Open issues**: 7 · **Commits**: 842
+- **Releases**: 60 · **Merged PRs**: 196 · **Open PRs**: 8 · **Closed issues**: 261 · **Open issues**: 8 · **Commits**: 842
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-08 | 2 | 4 | 1 | 3 | 1 | 15 |
-| last60d | 2026-10-09 | 4 | 59 | 7 | 39 | 6 | 73 |
-| 90d | 2026-09-09 | 16 | 74 | 8 | 45 | 7 | 115 |
-| last180d | 2026-06-11 | 27 | 98 | 8 | 82 | 7 | 185 |
-| 360d | 2025-12-13 | 60 | 196 | 8 | 261 | 7 | 618 |
-| last720d | 2024-12-18 | 60 | 196 | 8 | 261 | 7 | 842 |
+| 30d | 2026-11-09 | 2 | 4 | 1 | 3 | 2 | 15 |
+| last60d | 2026-10-10 | 4 | 59 | 7 | 39 | 7 | 73 |
+| 90d | 2026-09-10 | 14 | 74 | 8 | 44 | 8 | 115 |
+| last180d | 2026-06-12 | 27 | 93 | 8 | 81 | 8 | 185 |
+| 360d | 2025-12-14 | 60 | 196 | 8 | 261 | 8 | 618 |
+| last720d | 2024-12-19 | 60 | 196 | 8 | 261 | 8 | 842 |
 
 ## Release assets
 
@@ -79,4 +79,4 @@ Install metadata for nanobrew lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261208.yml` · 2026-12-08T11:41:29Z._
+_Snapshot: `data/card/261209.yml` · 2026-12-09T11:18:39Z._
