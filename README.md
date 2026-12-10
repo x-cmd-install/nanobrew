@@ -19,7 +19,7 @@ Total: **88,071** lines of code across **154** files in the top 5 languages.
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
 | Json | 42,186 | 0 | 0 | 30 |
-| Zig | 32,548 | 3,549 | 3,629 | 68 |
+| Zig | 32,548 | 3,554 | 3,629 | 68 |
 | JavaScript | 8,303 | 26 | 594 | 15 |
 | Python | 3,931 | 132 | 421 | 31 |
 | Sh | 1,036 | 142 | 149 | 10 |
@@ -33,27 +33,27 @@ Total: **88,071** lines of code across **154** files in the top 5 languages.
 ## Release
 
 - **Latest**: `intel-libraries-45799733378-1` (2026-11-07)
-- **Last commit**: 2026-12-07
+- **Last commit**: 2026-12-10
 - **Assets in release**: 10
 
 ## Popularity
 
-- **Stars**: 1,170 · **Forks**: 24 · **Open issues**: 269 · **Contributors**: 9
+- **Stars**: 1,172 · **Forks**: 24 · **Open issues**: 269 · **Contributors**: 9
 
 ## Totals (cumulative)
 
-- **Releases**: 60 · **Merged PRs**: 196 · **Open PRs**: 8 · **Closed issues**: 261 · **Open issues**: 8 · **Commits**: 842
+- **Releases**: 60 · **Merged PRs**: 199 · **Open PRs**: 2 · **Closed issues**: 269 · **Open issues**: 0 · **Commits**: 848
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-09 | 2 | 4 | 1 | 3 | 2 | 15 |
-| last60d | 2026-10-10 | 4 | 59 | 7 | 39 | 7 | 73 |
-| 90d | 2026-09-10 | 14 | 74 | 8 | 44 | 8 | 115 |
-| last180d | 2026-06-12 | 27 | 93 | 8 | 81 | 8 | 185 |
-| 360d | 2025-12-14 | 60 | 196 | 8 | 261 | 8 | 618 |
-| last720d | 2024-12-19 | 60 | 196 | 8 | 261 | 8 | 842 |
+| 30d | 2026-11-10 | 2 | 5 | 2 | 5 | 0 | 17 |
+| last60d | 2026-10-11 | 4 | 62 | 2 | 46 | 0 | 76 |
+| 90d | 2026-09-11 | 14 | 75 | 2 | 50 | 0 | 118 |
+| last180d | 2026-06-13 | 26 | 96 | 2 | 89 | 0 | 188 |
+| 360d | 2025-12-15 | 60 | 199 | 2 | 269 | 0 | 621 |
+| last720d | 2024-12-20 | 60 | 199 | 2 | 269 | 0 | 848 |
 
 ## Release assets
 
@@ -79,4 +79,4 @@ Install metadata for nanobrew lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261209.yml` · 2026-12-09T11:18:39Z._
+_Snapshot: `data/card/261210.yml` · 2026-12-10T14:33:06Z._
