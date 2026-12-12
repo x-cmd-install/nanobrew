@@ -48,12 +48,12 @@ Total: **88,071** lines of code across **154** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-11 | 2 | 5 | 2 | 5 | 0 | 17 |
-| last60d | 2026-10-12 | 4 | 62 | 2 | 45 | 0 | 76 |
-| 90d | 2026-09-12 | 13 | 75 | 2 | 50 | 0 | 118 |
-| last180d | 2026-06-14 | 26 | 96 | 2 | 89 | 0 | 188 |
-| 360d | 2025-12-16 | 60 | 199 | 2 | 269 | 0 | 621 |
-| last720d | 2024-12-21 | 60 | 199 | 2 | 269 | 0 | 848 |
+| 30d | 2026-11-12 | 2 | 5 | 2 | 5 | 0 | 17 |
+| last60d | 2026-10-13 | 4 | 62 | 2 | 45 | 0 | 76 |
+| 90d | 2026-09-13 | 13 | 75 | 2 | 50 | 0 | 118 |
+| last180d | 2026-06-15 | 26 | 96 | 2 | 87 | 0 | 188 |
+| 360d | 2025-12-17 | 60 | 199 | 2 | 269 | 0 | 621 |
+| last720d | 2024-12-22 | 60 | 199 | 2 | 269 | 0 | 848 |
 
 ## Release assets
 
@@ -79,4 +79,4 @@ Install metadata for nanobrew lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261211.yml` · 2026-12-11T15:16:24Z._
+_Snapshot: `data/card/261212.yml` · 2026-12-12T15:47:23Z._
