@@ -38,7 +38,7 @@ Total: **88,071** lines of code across **154** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 1,175 · **Forks**: 24 · **Open issues**: 269 · **Contributors**: 9
+- **Stars**: 1,176 · **Forks**: 24 · **Open issues**: 269 · **Contributors**: 9
 
 ## Totals (cumulative)
 
@@ -48,12 +48,12 @@ Total: **88,071** lines of code across **154** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-26 | 2 | 3 | 3 | 3 | 0 | 4 |
-| last60d | 2026-10-27 | 4 | 50 | 3 | 45 | 0 | 75 |
-| 90d | 2026-09-27 | 4 | 66 | 3 | 48 | 0 | 92 |
-| last180d | 2026-06-29 | 23 | 94 | 3 | 70 | 0 | 162 |
-| 360d | 2025-12-31 | 60 | 199 | 3 | 269 | 0 | 621 |
-| last720d | 2025-01-05 | 60 | 199 | 3 | 269 | 0 | 848 |
+| 30d | 2026-11-27 | 0 | 3 | 3 | 2 | 0 | 4 |
+| last60d | 2026-10-28 | 4 | 50 | 3 | 45 | 0 | 75 |
+| 90d | 2026-09-28 | 4 | 64 | 3 | 48 | 0 | 92 |
+| last180d | 2026-06-30 | 23 | 94 | 3 | 70 | 0 | 162 |
+| 360d | 2026-01-01 | 60 | 199 | 3 | 269 | 0 | 621 |
+| last720d | 2025-01-06 | 60 | 199 | 3 | 269 | 0 | 848 |
 
 ## Release assets
 
@@ -79,4 +79,4 @@ Install metadata for nanobrew lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261226.yml` · 2026-12-26T05:45:01Z._
+_Snapshot: `data/card/261227.yml` · 2026-12-27T05:33:47Z._
